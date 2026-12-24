@@ -30,6 +30,20 @@ This project was developed as a personal learning project to practice full-stack
 - Search claims by claim number, policy number, or customer.
 - Filter claims by status.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Customer Management
+![Customers](screenshots/customers.png)
+
+### Policy Management
+![Policies](screenshots/policies.png)
+
+### Claim Management
+![Claims](screenshots/claims.png)
+
 ## Tech Stack
 
 | Technology | Purpose |
